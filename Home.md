@@ -15,7 +15,7 @@ Welcome to the glitch0-events wiki!
 * * [team.txt file](https://github.com/CMPUT301W26glitch0/glitch0-events/blob/main/doc/team.txt)
 
 * Part 2:
-** Placeholder
+** [Product Backlog](https://github.com/CMPUT301W26glitch0/glitch0-events/wiki/Part-2:-Product-Backlog)
 
 
 
