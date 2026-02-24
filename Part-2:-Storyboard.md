@@ -14,3 +14,5 @@
 <img width="1400" height="805" alt="Organizer Enrolment" src="https://github.com/user-attachments/assets/79201fb7-f169-44a1-960e-a88a4f43f84b" />
 <img width="1400" height="863" alt="Organizer Notification Case" src="https://github.com/user-attachments/assets/f71a36e3-1640-4b24-886b-9b89f1cfb7b8" />
 <img width="1400" height="929" alt="Admin Use Case Flows" src="https://github.com/user-attachments/assets/92c50933-c88e-4c0a-be9e-c24c1421e405" />
+<img width="1400" height="931" alt="Login" src="https://github.com/user-attachments/assets/800339ae-10c8-4d61-90c2-4d6725fb14e9" />
+
