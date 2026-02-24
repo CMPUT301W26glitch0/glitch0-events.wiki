@@ -1,7 +1,7 @@
 > **Note:** For readability purposes, download images instead.
 
 ## Story Board Screen Descriptions
-<img width="1400" height="1287" alt="Entrant-2" src="https://github.com/user-attachments/assets/0f9f25ec-0f2f-4420-b60c-585cab09425e" />
+<img width="1300" height="1287" alt="Entrant-2" src="https://github.com/user-attachments/assets/0f9f25ec-0f2f-4420-b60c-585cab09425e" />
 <img width="1400" height="1080" alt="Organizer-2" src="https://github.com/user-attachments/assets/725c69cb-c12c-44ef-9602-ba003ab90517" />
 <img width="1400" height="688" alt="Admin-2" src="https://github.com/user-attachments/assets/7504ac63-20da-4bb7-92b0-70bd361cbfc2" />
 
