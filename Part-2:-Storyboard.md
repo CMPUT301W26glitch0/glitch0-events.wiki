@@ -1,9 +1,9 @@
-> **Note:** For readability, download images instead.
+> **Note:** For readability purposes, download images instead.
 
 ## Story Board Screen Descriptions
-<img width="1400" height="1280" alt="Entrant" src="https://github.com/user-attachments/assets/147cc2aa-483a-4a26-baf2-111d4f84f817" />
-<img width="1400" height="1064" alt="Organizer-2" src="https://github.com/user-attachments/assets/fdf40e30-d707-4d6c-a959-54bfa3342c83" />
-<img width="1400" height="655" alt="Admin" src="https://github.com/user-attachments/assets/63e5fe1a-6f0d-4d99-a970-3f3f8aea6abc" />
+<img width="1400" height="1287" alt="Entrant-2" src="https://github.com/user-attachments/assets/0f9f25ec-0f2f-4420-b60c-585cab09425e" />
+<img width="1400" height="1080" alt="Organizer-2" src="https://github.com/user-attachments/assets/725c69cb-c12c-44ef-9602-ba003ab90517" />
+<img width="1400" height="688" alt="Admin-2" src="https://github.com/user-attachments/assets/7504ac63-20da-4bb7-92b0-70bd361cbfc2" />
 
 ## Story Board Use Case Flows
 
