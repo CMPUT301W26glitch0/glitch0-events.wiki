@@ -1,3 +1,5 @@
+> **Note:** For readability, download images instead.
+
 ## Story Board Screen Descriptions
 <img width="1400" height="1280" alt="Entrant" src="https://github.com/user-attachments/assets/147cc2aa-483a-4a26-baf2-111d4f84f817" />
 <img width="1400" height="1064" alt="Organizer-2" src="https://github.com/user-attachments/assets/fdf40e30-d707-4d6c-a959-54bfa3342c83" />
