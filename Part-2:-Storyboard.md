@@ -1,5 +1,11 @@
 ## Placeholder for storyboard page content
 
 
-<img width="1920" height="1080" alt="Entrant-2" src="https://github.com/user-attachments/assets/053db5e9-fc9a-4fbe-b63f-f867a44fea08" />
+
+<img
+  src="https://github.com/user-attachments/assets/f134a7be-9759-4592-a781-9fb4d18f95bb"
+  alt="Entrant"
+  style="max-width:100%; height:auto;"
+>
+
 
