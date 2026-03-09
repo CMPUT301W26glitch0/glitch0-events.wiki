@@ -103,5 +103,7 @@ Page displaying the CRC Cards for Project Part 2.
 | has waiting list for entrants | entrant |
 | draws from entrant pool after registration period | lotteryPool |
 ## eventDB
+| Responsibilities | Collaborators |
+| :--- | :---: |
 | stores, updates and deletes event details such as organizer, name, date, price, number of spot, poster, waiting list, location and QR code | event |
 
