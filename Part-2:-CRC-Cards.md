@@ -14,14 +14,14 @@ Page displaying the CRC Cards for Project Part 2.
 | :--- | :---: |
 | opens for events and is open until deadline | event |
 | randomly selects entrants from pool after deadline | Organizer |
-| provides the result of selection for each entrant | |
-| when entrant declines invitation or does not accept it, it draws again to fill the spot | |
+| provides the result of selection for each entrant | entrant, notification, lotteryDB |
+| when entrant declines invitation or does not accept it, it draws again to fill the spot | entrant, notification, lotteryDB |
 ## lotteryDB
 | Responsibilities | Collaborators |
 | :--- | :---: |
 | stores all entrants and their selection result | lottery |
 | can delete applicants when they withdraw application | entrant |
-| can update applicant status upon draw or other changes in status | |
+| can update applicant status upon draw or other changes in status | lotteryPool, entrant |
 # Notification
 ## notification
 | Responsibilities | Collaborators |
@@ -41,12 +41,11 @@ Page displaying the CRC Cards for Project Part 2.
 | contains image file of poster | posterDB | 
 | poster is created for an event | event |
 | organizers upload and edit the poster | organizer |
-| admin can remove inappropriate image | admin |
 ## posterDB
 | Responsibilities | Collaborators |
 | :--- | :---: |
 | can upload, create or delete poster | poster |
-| admin can remove inappropriate poster | |
+| admin can remove inappropriate poster | admin |
 # Entrant
 ## entrant
 | Responsibilities | Collaborators |
@@ -56,8 +55,8 @@ Page displaying the CRC Cards for Project Part 2.
 | can freely join and withdraw events and view logs of history of registration | organizer |
 | can receive notification or turn it off | notification |
 | can be drawn from lotterypool and redrawn if some entrants leave the pool | lotteryPool |
-| can accept or decline invitation | |
-| can view number of applicants to the event | |
+| can accept or decline invitation | notification, lotteryPool |
+| can view number of applicants to the event | event, lotteryPool |
 | can be informed about criteria or guideline of the event | |
 | can signup for event in event detail page or QR code | |
 ## entrantDB
