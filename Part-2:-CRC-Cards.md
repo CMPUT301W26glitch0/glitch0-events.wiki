@@ -105,4 +105,67 @@ Page displaying the CRC Cards for Project Part 2.
 | Responsibilities | Collaborators |
 | :--- | :---: |
 | stores, updates and deletes event details such as organizer, name, date, price, number of spot, poster, waiting list, location and QR code | event |
+## MainAcitivity
+| Responsibilities | Collaborators |
+| :--- | :---: |
+| Handle login of entrant| entrantDB |
+| Handle login of organizer | organizerDB |
+| Redirect user to registration page | RegisterActivity |
+| Redirect entrant to main dashboard upon successful login | DashboardActivity |
+| Redirect organizer to main dashboard upon successful login | OrganizerDashboardActivity |
 
+## RegisterActivity
+| Responsibilities | Collaborators |
+| :--- | :---: |
+| Handle account creation for entrant | entrantDB |
+| Handle account creation for organizer | organizerDB |
+| Redirect entrant to main dashboard upon successful account creation | DashboardActivity |
+| Redirect organizer to main dashboard upon successful account creation | OrganizerDashboardActivity |
+
+## ProfileActivity
+| Responsibilities | Collaborators |
+| :--- | :---: |
+| Receives profile information of entrant | entrantDB |
+| Display profile information for entrant | entrant |
+| Receives profile information of organizer | organizerDB |
+| Display profile information for organizer | organizer |
+| Redirect user to DeleteProfileActivity if delete profile is selected | DeleteProfileActivity | 
+
+## DeleteProfileActivity
+| Responsibilities | Collaborators |
+| :--- | :---: |
+| Prompts entrant to press delete profile button | entrant |
+| If delete profile button is pressed, entrant's profile is deleted | entrantDB |
+| Prompts organizer to press delete profile button | organizer |
+| If delete profile button is pressed, entrant's profile is deleted | organizerDB |
+
+## DashboardActivity
+| Responsibilities | Collaborators |
+| :--- | :---: |
+| Entrant can navigate to ProfileActivity | ProfileActivity |
+| Entrant can navigate to MyEventsActivity | MyEventsActivity | 
+| Displays events | EventAdapter |
+| Entrant navigates to EventDetailActivity upon clicking on an event | EventDetailActivity |
+
+## EventDetailsActivity
+| Responsibilities | Collaborators |
+| :--- | :---: |
+| Entrant can return to DashboardActivity | DashboardActivity |
+| Entrant can view information about the event | eventDB |
+
+## MyEventsActivity
+| Responsibilities | Collaborators |
+| :--- | :---: |
+| Entrant can navigate to ProfileActivity | ProfileActivity |
+| Entrant can navigate to DashboardActivity | DashboardActivity | 
+| Display history of entrant's events | MyEventsAdapter |
+
+## EventAdapater
+| Responsibilities | Collaborators |
+| :--- | :---: |
+| Process event information and display information | eventDB |
+
+## MyEventsAdapater
+| Responsibilities | Collaborators |
+| :--- | :---: |
+| Display history of events for entrant | entrantDB |
