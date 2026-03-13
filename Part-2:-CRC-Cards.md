@@ -114,6 +114,7 @@ Page displaying the CRC Cards for Project Part 2.
 | Redirect entrant to main dashboard upon successful login | DashboardActivity |
 | Redirect organizer to main dashboard upon successful login | OrganizerDashboardActivity |
 
+#SharedUI
 ## RegisterActivity
 | Responsibilities | Collaborators |
 | :--- | :---: |
@@ -139,6 +140,7 @@ Page displaying the CRC Cards for Project Part 2.
 | Prompts organizer to press delete profile button | organizer |
 | If delete profile button is pressed, entrant's profile is deleted | organizerDB |
 
+#EntrantUI
 ## DashboardActivity
 | Responsibilities | Collaborators |
 | :--- | :---: |
@@ -171,6 +173,7 @@ Page displaying the CRC Cards for Project Part 2.
 | :--- | :---: |
 | Display history of events for entrant | entrantDB |
 
+# OrganizerUI
 ## OrganizerDashboardActivity
 | Responsibilities | Collaborators |
 | :--- | :---: |
@@ -226,6 +229,7 @@ Page displaying the CRC Cards for Project Part 2.
 | Upon registration deadline, draw from pool of entrants | eventDB |
 | Notify entrants about the result | notificationDB |
 
+# AdminUI
 ## AdminDashBoardActiviy
 | Responsibilities | Collaborators |
 | :--- | :---: |
