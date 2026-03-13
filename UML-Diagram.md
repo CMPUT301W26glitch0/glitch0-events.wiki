@@ -1,0 +1,1 @@
+Link to full high quality image of the UML diagram: https://drive.google.com/file/d/17YXMpeZfWcQSAwhS5beut0NUkR27zpnE/view?usp=sharing
