@@ -57,22 +57,22 @@ Page displaying the CRC Cards for Project Part 2.
 | can be drawn from lotterypool and redrawn if some entrants leave the pool | lotteryPool |
 | can accept or decline invitation | notification, lotteryPool |
 | can view number of applicants to the event | event, lotteryPool |
-| can be informed about criteria or guideline of the event | |
-| can signup for event in event detail page or QR code | |
+| can be informed about criteria or guideline of the event | event, eventDB |
+| can signup for event in event detail page or QR code | event, eventDB |
 ## entrantDB
 | Responsibilities | Collaborators |
 | :--- | :---: |
 | can create, edit and delete profile | entrant |
 | admin can remove profile | admin |
-| can read event, event detail and related content such as poster | |
-| can read history of application and their result | |
+| can read event, event detail and related content such as poster | event, eventDB, lotteryDB, poster |
+| can read history of application and their result | entrant |
 # Admin
 ## admin
 | Responsibilities | Collaborators |
 | :--- | :---: |
-| able to browse and remove event and poster | event |
+| able to browse and remove event and poster | event, poster |
 | able to remove profile | profile |
-| able to remove organizers | organizers |
+| able to remove organizers | organizer |
 | able to browse notification history | notification |
 ## adminDB
 | Responsibilities | Collaborators |
