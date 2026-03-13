@@ -33,7 +33,7 @@ Page displaying the CRC Cards for Project Part 2.
 | Responsibilities | Collaborators |
 | :--- | :---: |
 | stores logs of notification and related information | notification |
-| can update information such as change in entrants | |
+| can update information such as change in entrants | entrant, entrantDB, organizer |
 # Poster
 ## poster
 | Responsibilities | Collaborators |
@@ -77,7 +77,7 @@ Page displaying the CRC Cards for Project Part 2.
 ## adminDB
 | Responsibilities | Collaborators |
 | :--- | :---: |
-| stores login information for admin | admin |
+| stores login information for admin | admin, posterDB, eventDB, profileDB, notificationDB |
 # Organizers
 ## organizer
 | Responsibilities | Collaborators |
@@ -87,13 +87,13 @@ Page displaying the CRC Cards for Project Part 2.
 | can upload details of event | event |
 | can view list of entrants | entrant |
 | can send notification | notification |
-| can enable or disable geolocation requirement | |
-| can set limit for waiting list and attendee | |
-| can choose to draw for replacement entrant when entrants leave | |
+| can enable or disable geolocation requirement | event, lotteryPool |
+| can set limit for waiting list and attendee | event, lotteryPool |
+| can choose to draw for replacement entrant when entrants leave | event, lotteryPool |
 ## organizerDB
 | Responsibilities | Collaborators |
 | :--- | :---: |
-| stores organizer's information | organizer | 
+| stores organizer's information | organizer, posterDB, eventDB, notificationDB | 
 # Event
 ## event 
 | Responsibilities | Collaborators |
