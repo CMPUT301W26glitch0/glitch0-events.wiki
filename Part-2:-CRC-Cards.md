@@ -225,3 +225,25 @@ Page displaying the CRC Cards for Project Part 2.
 | :--- | :---: |
 | Upon registration deadline, draw from pool of entrants | eventDB |
 | Notify entrants about the result | notificationDB |
+
+## AdminDashBoardActiviy
+| Responsibilities | Collaborators |
+| :--- | :---: |
+| Displays events | AdminEventAdapter |
+| Navigate to deleteEventActivity | deleteEventActivity |
+| Navigate to banOrganizerActivity | banOrganizerActivity |
+
+## AdminEventAdapter
+| Responsibilities | Collaborators |
+| :--- | :---: |
+| Displays all events for admin browsing | eventDB |
+
+## deleteEventActivity
+| Responsibilities | Collaborators |
+| :--- | :---: |
+| Admin views event details deletes event upon pressing delete | eventDB |
+
+## banOrganizerActivity
+| Responsibilities | Collaborators |
+| :--- | :---: |
+| View organizer detail and flag account for ban | organizerDB |
