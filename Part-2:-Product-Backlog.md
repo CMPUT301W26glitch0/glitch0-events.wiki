@@ -3,7 +3,7 @@ This page outlines the product backlog for our group project, where each user st
 
 ## Entrant (User) Stories:
 | User Story Code | User Story Description | Risk Level | Story Points | Status |
-|---|---|---|---|
+|---|---|---|---|---|
 | US 01.01.01 | As an entrant, I want to join the waiting list for a specific event | Low | 3 |
 | US 01.01.02 | As an entrant, I want to leave the waiting list for a specific event | Low | 2 |
 | US 01.01.03 | As an entrant, I want to be able to see a list of events that I can join the waiting list for. | Low | 5 |
