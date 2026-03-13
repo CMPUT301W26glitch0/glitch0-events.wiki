@@ -2,7 +2,7 @@
 This page outlines the product backlog for our group project, where each user story given by the Project Problem Description has been assessed and assigned a risk level and story point estimate to guide sprint planning and development prioritization. Story points follow a Fibonacci scale of 1, 2, 3, 5, 8, and 13, where higher values reflect greater complexity and effort. This backlog is not final - expect the story points and risk levels to change as the project continues.
 
 ## Entrant (User) Stories:
-| User Story Code | User Story Description | Risk Level | Story Points |
+| User Story Code | User Story Description | Risk Level | Story Points | Status |
 |---|---|---|---|
 | US 01.01.01 | As an entrant, I want to join the waiting list for a specific event | Low | 3 |
 | US 01.01.02 | As an entrant, I want to leave the waiting list for a specific event | Low | 2 |
