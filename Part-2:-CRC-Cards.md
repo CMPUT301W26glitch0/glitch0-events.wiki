@@ -114,7 +114,7 @@ Page displaying the CRC Cards for Project Part 2.
 | Redirect entrant to main dashboard upon successful login | DashboardActivity |
 | Redirect organizer to main dashboard upon successful login | OrganizerDashboardActivity |
 
-#SharedUI
+# SharedUI
 ## RegisterActivity
 | Responsibilities | Collaborators |
 | :--- | :---: |
@@ -140,7 +140,7 @@ Page displaying the CRC Cards for Project Part 2.
 | Prompts organizer to press delete profile button | organizer |
 | If delete profile button is pressed, entrant's profile is deleted | organizerDB |
 
-#EntrantUI
+# EntrantUI
 ## DashboardActivity
 | Responsibilities | Collaborators |
 | :--- | :---: |
