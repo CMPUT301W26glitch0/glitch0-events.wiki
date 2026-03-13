@@ -25,8 +25,8 @@ This page outlines the product backlog for our group project, where each user st
 | US 01.07.01 | As an entrant, I want to be identified by my device, so that I don't have to use a username and password. | High | 5 | ✅ Complete |
 
 ## Organizer Stories:
-| User Story Code | User Story Description | Risk Level | Story Points |
-|---|---|---|---|
+| User Story Code | User Story Description | Risk Level | Story Points | Status |
+|---|---|---|---|---|
 | US 02.01.01 | As an organizer I want to create a new event and generate a unique promotional QR code that links to the event description and event poster in the app. | High | 8 | ✅ Complete |
 | US 02.01.04 | As an organizer, I want to set a registration period. | Medium | 3 | ✅ Complete |
 | US 02.02.01 | As an organizer I want to view the list of entrants who joined my event waiting list | Low | 3 | ✅ Complete |
@@ -48,8 +48,8 @@ This page outlines the product backlog for our group project, where each user st
 | US 02.07.03 | As an organizer I want to send a notification to all cancelled entrants | Low | 2 |
 
 ## Admin Stories:
-| User Story Code | User Story Description | Risk Level | Story Points |
-|---|---|---|---|
+| User Story Code | User Story Description | Risk Level | Story Points | Status |
+|---|---|---|---|---|
 | US 03.01.01 | As an administrator, I want to be able to remove events. | Medium | 3 |
 | US 03.02.01 | As an administrator, I want to be able to remove profiles. | High | 5 |
 | US 03.03.01 | As an administrator, I want to be able to remove images. | Medium | 3 |
