@@ -3,7 +3,7 @@
 ## Story Board Screen Descriptions
 
 
-<img width="1500" height="1632" alt="Entrant Mockup Caption" src="https://github.com/user-attachments/assets/38fb69c5-6d5f-4603-b44c-fdfb470a5f52" />
+<img width="750" height="816" alt="Entrant Mockup Caption" src="https://github.com/user-attachments/assets/38fb69c5-6d5f-4603-b44c-fdfb470a5f52" />
 <img width="1500" height="1341" alt="Organizer Mockup Caption" src="https://github.com/user-attachments/assets/08ea029f-7193-4a71-9e97-b36de78b6d51" />
 <img width="1500" height="701" alt="Admin Mockup Caption" src="https://github.com/user-attachments/assets/ef129974-0914-4738-90ac-d71a74904a34" />
 
