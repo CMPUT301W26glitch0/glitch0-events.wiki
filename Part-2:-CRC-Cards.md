@@ -146,6 +146,7 @@ Page displaying the CRC Cards for Project Part 2.
 | Entrant can navigate to MyEventsActivity | MyEventsActivity | 
 | Displays events | EventAdapter |
 | Entrant navigates to EventDetailActivity upon clicking on an event | EventDetailActivity |
+| Entrants can view notifications | notification |
 
 ## EventDetailsActivity
 | Responsibilities | Collaborators |
@@ -169,3 +170,58 @@ Page displaying the CRC Cards for Project Part 2.
 | Responsibilities | Collaborators |
 | :--- | :---: |
 | Display history of events for entrant | entrantDB |
+
+## OrganizerDashboardActivity
+| Responsibilities | Collaborators |
+| :--- | :---: |
+| Organizers can create new events | CreateEventsActivity |
+| Organizers can view the events they organized | OrganizerEventAdapter |
+| Organizers can access their profile | ProfileActivity |
+
+## OrganizerEventAdapater
+| Responsibilities | Collaborators |
+| :--- | :---: |
+| View event details and edit it | eventDB |
+
+## CreateEventAvtivity
+| Responsibilities | Collaborators |
+| :--- | :---: |
+| Create new event | eventDB |
+| Recieve poster for event | posterDB |
+| Set deadlines for event | RegistrationTimingActivity |
+
+## RegistrationTimingActivity
+| Responsibilities | Collaborators |
+| :--- | :---: |
+| Allows organizers to set deadlines for registration and event | CreateEventActivity |
+
+## OrganizerEventDetailsActivity
+| Responsibilities | Collaborators |
+| :--- | :---: |
+| Organizer can view, edit, delete event | eventDB |
+| Organizer can view QR code for event | QRdisplayActivity |
+| Organizer can navigate back to OrganizerDashboardActivity | OrganizerDashboardActivity |
+| Organizer can navigate to EntrantListActivity | EntrantListActivity |
+| Organizer can navigate to LotteryDrawActivity | LotteryDrawActivity |
+
+## QRdisplayActivity
+| Responsibilities | Collaborators |
+| :--- | :---: |
+| Display QR code for registration | OrganizerEventDetailActivity |
+
+## EntrantListActivity
+| Responsibilities | Collaborators |
+| :--- | :---: |
+| Can see list of entrants and their status | EntrantAdapter |
+| Organizers can navigate back to OrganizerEventDetailsActivity | OrganizerEventDetailsActivity |
+
+## EntrantAdapter
+| Responsibilities | Collaborators |
+| :--- | :---: |
+| Recieves entrant details for entrants who joined the pool and displays it | entrantDB |
+
+## LotteryDrawActivity
+| Responsibilities | Collaborators |
+| :--- | :---: |
+| Upon registration deadline, draw from pool of entrants | eventDB |
+| Notify entrants about the result | notificationDB |
