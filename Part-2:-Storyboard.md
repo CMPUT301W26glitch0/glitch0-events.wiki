@@ -1,9 +1,11 @@
 > **Note:** For readability purposes, download images instead.
 
 ## Story Board Screen Descriptions
-<img width="1300" height="1287" alt="Entrant-2" src="https://github.com/user-attachments/assets/0f9f25ec-0f2f-4420-b60c-585cab09425e" />
-<img width="1400" height="1080" alt="Organizer-2" src="https://github.com/user-attachments/assets/725c69cb-c12c-44ef-9602-ba003ab90517" />
-<img width="1400" height="688" alt="Admin-2" src="https://github.com/user-attachments/assets/7504ac63-20da-4bb7-92b0-70bd361cbfc2" />
+
+
+<img width="1500" height="1632" alt="Entrant Mockup Caption" src="https://github.com/user-attachments/assets/38fb69c5-6d5f-4603-b44c-fdfb470a5f52" />
+<img width="1500" height="1341" alt="Organizer Mockup Caption" src="https://github.com/user-attachments/assets/08ea029f-7193-4a71-9e97-b36de78b6d51" />
+<img width="1500" height="701" alt="Admin Mockup Caption" src="https://github.com/user-attachments/assets/ef129974-0914-4738-90ac-d71a74904a34" />
 
 ## Story Board Use Case Flows
 
@@ -14,5 +16,6 @@
 <img width="1400" height="805" alt="Organizer Enrolment" src="https://github.com/user-attachments/assets/79201fb7-f169-44a1-960e-a88a4f43f84b" />
 <img width="1400" height="863" alt="Organizer Notification Case" src="https://github.com/user-attachments/assets/f71a36e3-1640-4b24-886b-9b89f1cfb7b8" />
 <img width="1400" height="929" alt="Admin Use Case Flows" src="https://github.com/user-attachments/assets/92c50933-c88e-4c0a-be9e-c24c1421e405" />
-<img width="1400" height="931" alt="Login" src="https://github.com/user-attachments/assets/800339ae-10c8-4d61-90c2-4d6725fb14e9" />
+<img width="1863" height="1952" alt="Login" src="https://github.com/user-attachments/assets/ee0326bb-50d8-46e1-96a0-eadc77bdf861" />
+
 
