@@ -62,6 +62,9 @@ This page outlines the product backlog for our group project, where each user st
 ## Part 3 Progress Summary:
 
 **Total Story Points Completed:** 63 points
+
 **Entrant Stories:** 14/19 complete (74%)
+
 **Organizer Stories:** 7/19 complete (37%)
+
 **Admin Stories:** 0/8 complete (0%)
