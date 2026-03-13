@@ -1,5 +1,8 @@
 Page displaying the CRC Cards for Project Part 2.
 
+****NOTE:****
+Updates/revisions have been made to the CRC Cards present in this page, in reference to TA feedback.
+
 # Profile
 ## profile
 | Responsibilities | Collaborators |
