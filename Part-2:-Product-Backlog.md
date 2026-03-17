@@ -7,7 +7,9 @@ This page outlines the product backlog for our group project, where each user st
 | US 01.01.01 | As an entrant, I want to join the waiting list for a specific event | Low | 3 | ✅ Complete |
 | US 01.01.02 | As an entrant, I want to leave the waiting list for a specific event | Low | 2 | ✅ Complete |
 | US 01.01.03 | As an entrant, I want to be able to see a list of events that I can join the waiting list for. | Low | 5 | ✅ Complete |
-| US 01.01.04 | As an entrant, I want to filter events based on my interests and availability. | Medium | 5 | ✅ Complete |
+| US 01.01.04 | As an entrant, I want to filter events based on my availability and event capacity. | Medium | 5 | ✅ Complete |
+| US 01.01.05 | As an entrant, I want to search for events by keyword to find events based on my interests | Low | 3 | 
+| US 01.01.06 | As an entrant, I want to use keyword search with filtering to narrow my event search.| Medium | 5 | 
 | US 01.02.01 | As an entrant, I want to provide my personal information such as name, email and optional phone number in the app | Low | 3 | ✅ Complete |
 | US 01.02.02 | As an entrant I want to update information such as name, email and contact information on my profile | Low | 2 | ✅ Complete |
 | US 01.02.03 | As an entrant, I want to have a history of events I have registered for, whether I was selected or not. | Low | 3 | ✅ Complete |
@@ -20,14 +22,22 @@ This page outlines the product backlog for our group project, where each user st
 | US 01.05.03 | As an entrant I want to be able to decline an invitation when chosen to participate in an event. | Medium | 3 | ✅ Complete |
 | US 01.05.04 | As an entrant, I want to know how many total entrants are on the waiting list for an event. | Low | 2 |
 | US 01.05.05 | As an entrant, I want to be informed about the criteria or guidelines for the lottery selection process. | Low | 1 |
+| US 01.05.06 | As an entrant, I want to receive a notification that I've been invited to join the waiting list for a private event. | Medium | 3 | 
+| US 01.05.07 | As an entrant, I want to accept or decline an invitation to join the waiting list for a private event. | Low | 3 | 
 | US 01.06.01 | As an entrant I want to view event details within the app by scanning the promotional QR code. | Medium | 5 | ✅ Complete |
 | US 01.06.02 | As an entrant I want to be able to be sign up for an event by from the event details. | Low | 3 | ✅ Complete |
 | US 01.07.01 | As an entrant, I want to be identified by my device, so that I don't have to use a username and password. | High | 5 | ✅ Complete |
+| US 01.08.01 | As an entrant, I want to post a comment on an event. | Low | 3 | 
+| US 01.08.02 | As an entrant, I want to view comments on an event. | Low | 2 | 
+| US 01.09.01 | As an entrant, I want to receive a notification if I have been invited to be a co-organizer for an event. | Low | 2 | 
+
 
 ## Organizer Stories:
 | User Story Code | User Story Description | Risk Level | Story Points | Status |
 |---|---|---|---|---|
-| US 02.01.01 | As an organizer I want to create a new event and generate a unique promotional QR code that links to the event description and event poster in the app. | High | 8 | ✅ Complete |
+| US 02.01.01 | As an organizer I want to create a new **public** event and generate a unique promotional QR code that links to the event description and event poster in the app. | High | 8 | ✅ Complete |
+| US 02.01.02 | As an organizer, I want to create a private event that is not visible on the event listing and does not generate a promotional QR code. | Medium | 5 | 
+| US 02.01.03 | As an organizer, I want to invite specific entrants to a private event's waiting list by searching via name, phone number and/or email. | High | 8 | 
 | US 02.01.04 | As an organizer, I want to set a registration period. | Medium | 3 | ✅ Complete |
 | US 02.02.01 | As an organizer I want to view the list of entrants who joined my event waiting list | Low | 3 | ✅ Complete |
 | US 02.02.02 | As an organizer I want to see on a map where entrants joined my event waiting list from. | High | 8 |
@@ -46,6 +56,9 @@ This page outlines the product backlog for our group project, where each user st
 | US 02.07.01 | As an organizer I want to send notifications to all entrants on the waiting list | Medium | 3 |
 | US 02.07.02 | As an organizer I want to send notifications to all selected entrants | Low | 2 |
 | US 02.07.03 | As an organizer I want to send a notification to all cancelled entrants | Low | 2 |
+| US 02.08.01 | As an organizer, I want to view and delete entrant comments on my event. | Low | 3 |
+| US 02.08.02 | As an organizer, I want to comment on my events. | Low | 2 | 
+| US 02.09.01 | As an organizer, I want to assign an entrant as a co-organizer for my event, which prevents them from joining the entrant pool for that event. | Medium | 5 |
 
 ## Admin Stories:
 | User Story Code | User Story Description | Risk Level | Story Points | Status |
@@ -58,13 +71,19 @@ This page outlines the product backlog for our group project, where each user st
 | US 03.06.01 | As an administrator, I want to be able to browse images that are uploaded so I can remove them if necessary. | Low | 3 |
 | US 03.07.01 | As an administrator I want to remove organizers that violate app policy. | High | 5 |
 | US 03.08.01 | As an administrator, I want to review logs of all notifications sent to entrants by organizers. | Medium | 5 |
+| US 03.09.01 | As an administrator, I should also be able to be an organizer and/or an entrant with my admin profile. | Medium | 5 | 
+| US 03.10.01 | As an administrator, I want to remove event comments that violate app policy. | Low | 2 |
 
 ## Part 3 Progress Summary:
 
+**Completion Status:**
+
+- **Entrant:** 14/26 complete (54%)
+
+- **Organizer:** 7/24 complete (29%)
+
+- **Admin:** 0/10 complete (0%)
+
+- **Overall:** 21/60 complete (35%)
+
 **Total Story Points Completed:** 63 points
-
-**Entrant Stories:** 14/19 complete (74%)
-
-**Organizer Stories:** 7/19 complete (37%)
-
-**Admin Stories:** 0/8 complete (0%)
