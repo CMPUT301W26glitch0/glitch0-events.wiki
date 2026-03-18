@@ -69,18 +69,25 @@ The following user stories are features aimed to be complete by the Halfway-Chec
 ## Sprint Retrospective
 
 ### What went well?
-- Placeholder text
+- Members were able to communicate work processes effectively, allowing for seamless teamwork. 
 
 ### What could be improved?
-- Placeholder text
+- Division of work between group members could be done a bit earlier next time, to allow for a bit more time when actually working on the application itself.
 
 ## Sprint Review
 
 ### Work completed
-- Placeholder text (what we were able to complete during this timeframe)
+- 20/24 of the Halfway-Checkpoint user stories have been marked as complete within the repo's issues.
 
 ### Work not completed
-- Placeholder text (planned work we were not able to complete during this timeframe)
+- As it currently stands within the repos issues tab, US 01.04.01, US 01.04.02, US 02.05.01, US 02.05.02 are the user stories that are not marked as complete.
 
 ### Current system state
-- Placeholder text (what our current system looks like, what features it has, etc.)
+- Our current application has the following general features:
+  - Allows for users (entrants and organizers) to sign up with their personal information, along with updating it.
+  - Organizers can create events with specifics (event type, event date, registration window, entrant registration limit, etc.)
+  - Organizers can see a list of entrant users who sign up for their events.
+  - Entrants can join/leave event waiting lists.
+  - Entrants can filter events based on desired specifics, along with checking their event history in the My Event tab.
+  - Entrants can accept/decline event invitations after lottery selection.
+  - QR code is provided when events are created, allowing for entrant users to scan QR codes in which pop up the event tied to the QR code.
