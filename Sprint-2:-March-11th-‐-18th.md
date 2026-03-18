@@ -7,9 +7,8 @@
 
 ### User Story Feature Implementation
 
-The following user stories are features aimed to be complete by the Final Deadline, divided by implementation dependency. Divided user stories are assigned to members with possibility for collaboration, and are subject to change if needed.
-
-User Story Grouping Placeholder
+- For this weeks Sprint Work Planning, we are still prioritizing the user stories that are aimed to be complete by the Halfway-Checkpoint, in which were separated into groupings, seen in the Sprint Meeting prior to this week. 
+- Once the user stories marked for the halfway checkpoint were implemented, group members are encouraged to test and provide bug fixes if necessary.
 
 ## Sprint Retrospective
 
