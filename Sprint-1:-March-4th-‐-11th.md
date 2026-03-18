@@ -78,6 +78,8 @@ The following user stories are features aimed to be complete by the Halfway-Chec
 
 ### Work completed
 - 20/24 of the Halfway-Checkpoint user stories have been marked as complete within the repo's issues.
+- UML for this versions code is completed.
+- Storyboard edits were updated to existing storyboard
 
 ### Work not completed
 - As it currently stands within the repos issues tab, US 01.04.01, US 01.04.02, US 02.05.01, US 02.05.02 are the user stories that are not marked as complete.
