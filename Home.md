@@ -22,3 +22,4 @@ Welcome to the glitch0-events wiki!
 
 # Sprint Meetings
   * [Sprint 1 - March 4th - 11th](https://github.com/CMPUT301W26glitch0/glitch0-events/wiki/Sprint-1:-March-4th-%E2%80%90-11th)
+  * [Sprint 2 - March 11th - 18th](https://github.com/CMPUT301W26glitch0/glitch0-events/wiki/Sprint-2:-March-11th-%E2%80%90-18th)
