@@ -271,5 +271,16 @@ Updates/revisions have been made to the CRC Cards present in this page, in refer
 
 ##ImageUtils
 
+# AdminUI
+## AdminDashboardActivity
+| Responsibilities | Collaborators |
+| :--- | :---: |
+| Main dashboard for admin, list all events and can delete the event | eventDB |
+| Sends notifications to entrants and attendees upon cancellation | notification |
+| Deletes poster from database | posterDB |
 
-
+## AdminEventAdapter
+| Responsibilities | Collaborators |
+| :--- | :---: |
+| Displays event on AdminDashboardActivity | AdminDashboardActivity |
+| Handles list of events that is displayed, including deletation | event |
