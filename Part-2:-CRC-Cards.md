@@ -232,25 +232,44 @@ Updates/revisions have been made to the CRC Cards present in this page, in refer
 | Upon registration deadline, draw from pool of entrants | eventDB |
 | Notify entrants about the result | notificationDB |
 
-# AdminUI
-## AdminDashBoardActiviy
+##CoOrganizerInvitationActivity
 | Responsibilities | Collaborators |
 | :--- | :---: |
-| Displays events | AdminEventAdapter |
-| Navigate to deleteEventActivity | deleteEventActivity |
-| Navigate to banOrganizerActivity | banOrganizerActivity |
+| Display CoOrganizer invitation for entrant to accept or decline | entrant |
+| Navigate to EventDetailActivitiy on accept | EventDetailActivity |
+| Terminates activity if decline | |
 
-## AdminEventAdapter
-| Responsibilities | Collaborators |
-| :--- | :---: |
-| Displays all events for admin browsing | eventDB |
+##CommentAdapter
 
-## deleteEventActivity
-| Responsibilities | Collaborators |
-| :--- | :---: |
-| Admin views event details deletes event upon pressing delete | eventDB |
+##FilterEventsActivity
 
-## banOrganizerActivity
-| Responsibilities | Collaborators |
-| :--- | :---: |
-| View organizer detail and flag account for ban | organizerDB |
+##QRScanActivity
+
+##ScanQRActivity
+
+##QRCodeScanner
+
+##Comment
+
+##InviteEntrantToWaitingListActivity
+
+##InviteUserAdapter
+
+##InvitedEntrantAdapter
+
+##NotifyCancelledEntrantActivity
+
+##NotifySelectedEntrantsActivity
+
+##NotifyWaitingListActivity
+
+##OrganizerCommentAdapter
+
+##RegistrationTimingActivity
+
+##WaitingListMapActivity
+
+##ImageUtils
+
+
+
