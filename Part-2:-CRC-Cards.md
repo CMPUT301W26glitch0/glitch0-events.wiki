@@ -49,6 +49,10 @@ Updates/revisions have been made to the CRC Cards present in this page, in refer
 | :--- | :---: |
 | can upload, create or delete poster | poster |
 | admin can remove inappropriate poster | admin |
+
+# Comment
+## Comment 
+
 # Entrant
 ## entrant
 | Responsibilities | Collaborators |
@@ -176,6 +180,23 @@ Updates/revisions have been made to the CRC Cards present in this page, in refer
 | :--- | :---: |
 | Display history of events for entrant | entrantDB |
 
+##CoOrganizerInvitationActivity
+| Responsibilities | Collaborators |
+| :--- | :---: |
+| Display CoOrganizer invitation for entrant to accept or decline | entrant |
+| Navigate to EventDetailActivitiy on accept | EventDetailActivity |
+| Terminates activity if decline | |
+
+## CommentAdapter
+
+## FilterEventsActivity
+
+## NotificationActivity
+
+## QRScanActivity
+
+## ScanQRActivity
+
 # OrganizerUI
 ## OrganizerDashboardActivity
 | Responsibilities | Collaborators |
@@ -232,44 +253,25 @@ Updates/revisions have been made to the CRC Cards present in this page, in refer
 | Upon registration deadline, draw from pool of entrants | eventDB |
 | Notify entrants about the result | notificationDB |
 
-##CoOrganizerInvitationActivity
-| Responsibilities | Collaborators |
-| :--- | :---: |
-| Display CoOrganizer invitation for entrant to accept or decline | entrant |
-| Navigate to EventDetailActivitiy on accept | EventDetailActivity |
-| Terminates activity if decline | |
+## AssignCoOrganizerActivity
 
-##CommentAdapter
+## InviteEntrantToWaitingListActivity
 
-##FilterEventsActivity
+## InviteUserAdapter
 
-##QRScanActivity
+## InvitedEntrantAdapter
 
-##ScanQRActivity
+## NotifyCancelledEntrantsActivity
 
-##QRCodeScanner
+## NotifySelectedEntrantsActivity
 
-##Comment
+## NotifyWaitingListActivity
 
-##InviteEntrantToWaitingListActivity
+## OrganizerCommentAdapter
 
-##InviteUserAdapter
+## WaitingListMapAcitivty
 
-##InvitedEntrantAdapter
 
-##NotifyCancelledEntrantActivity
-
-##NotifySelectedEntrantsActivity
-
-##NotifyWaitingListActivity
-
-##OrganizerCommentAdapter
-
-##RegistrationTimingActivity
-
-##WaitingListMapActivity
-
-##ImageUtils
 
 # AdminUI
 ## AdminDashboardActivity
@@ -283,4 +285,10 @@ Updates/revisions have been made to the CRC Cards present in this page, in refer
 | Responsibilities | Collaborators |
 | :--- | :---: |
 | Displays event on AdminDashboardActivity | AdminDashboardActivity |
-| Handles list of events that is displayed, including deletation | event |
+| Handles list of events that is displayed, including deleting | eventDB |
+
+## AdminProfileAdapter
+| Responsibilities | Collaborators |
+| :--- | :---: |
+| Display profiles on AdminDashboardActivity | AdminDashboardActivity |
+| Handles list of profiles displayed, including deletating | profileDB |
