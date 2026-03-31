@@ -11,10 +11,6 @@ Welcome to the glitch0-events wiki!
 | Taehun Lee  | Hentyphoon  |
 
 # Project Milestones
-* Part 1: 
-  * [team.txt file](https://github.com/CMPUT301W26glitch0/glitch0-events/blob/main/doc/team.txt)
-
-
 * Part 2:
   * [Product Backlog - List of all user stories](https://github.com/CMPUT301W26glitch0/glitch0-events/wiki/Part-2:-Product-Backlog)
   * [Storyboard - App Layout Diagram](https://github.com/CMPUT301W26glitch0/glitch0-events/wiki/Part-2:-Storyboard)
