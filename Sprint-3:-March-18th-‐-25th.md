@@ -1,4 +1,4 @@
-# Sprint 3: March 18thth - 25th
+# Sprint 3: March 18th - 25th
 ## Work Planning
 
 ### User Story Feature Implementation
