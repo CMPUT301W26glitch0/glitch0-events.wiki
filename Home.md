@@ -15,6 +15,7 @@ Welcome to the glitch0-events wiki!
   * [Product Backlog - List of all user stories](https://github.com/CMPUT301W26glitch0/glitch0-events/wiki/Part-2:-Product-Backlog)
   * [Storyboard - App Layout Diagram](https://github.com/CMPUT301W26glitch0/glitch0-events/wiki/Part-2:-Storyboard)
   * [CRC Cards](https://github.com/CMPUT301W26glitch0/glitch0-events/wiki/Part-2:-CRC-Cards)
+  * [UML Diagram](https://github.com/CMPUT301W26glitch0/glitch0-events/wiki/Deliverable-%E2%80%90-UML-Diagram)
 
 # Sprint Meetings
   * [Sprint 1 - March 4th - 11th](https://github.com/CMPUT301W26glitch0/glitch0-events/wiki/Sprint-1:-March-4th-%E2%80%90-11th)
