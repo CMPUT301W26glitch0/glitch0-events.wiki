@@ -10,8 +10,8 @@ Welcome to the glitch0-events wiki!
 | Hanson Xu  | Yamikazexz  |
 | Taehun Lee  | Hentyphoon  |
 
-# Project Milestones
-* Part 2:
+# Project Deliverables
+* Deliverables within all parts of the project can be found here:
   * [Product Backlog - List of all user stories](https://github.com/CMPUT301W26glitch0/glitch0-events/wiki/Part-2:-Product-Backlog)
   * [Storyboard - App Layout Diagram](https://github.com/CMPUT301W26glitch0/glitch0-events/wiki/Part-2:-Storyboard)
   * [CRC Cards](https://github.com/CMPUT301W26glitch0/glitch0-events/wiki/Part-2:-CRC-Cards)
