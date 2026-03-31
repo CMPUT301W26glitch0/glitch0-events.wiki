@@ -13,18 +13,20 @@
 ## Sprint Retrospective
 
 ### What went well?
-- Placeholder text
+- Work was able to be completed in accordance to group communication, regarding which features are to be implemented one after the other.
+- Occasionally shifting to collaborative work sessions (whether in person or on call) significantly improved communication and reduced the confusion that came from members working on features in isolation. Working together in real time allowed us to catch issues early, align on implementation decisions, and avoid the merge conflicts that arose from parallel independent work.
 
 ### What could be improved?
-- Placeholder text
+- Initially, assigning features to individual members to implement separately led to confusion and frequent merge conflicts, making integration difficult. Going forward we recognized that coordinating work sessions where multiple members contribute on a single device or branch is more effective for our group. This is reflected in the reduced individual branch commit activity during periods where we were working collaboratively.
 
 ## Sprint Review
 
 ### Work completed
-- Placeholder text (what we were able to complete during this timeframe)
+- Most of entrant and organizer features are either implemented, or planned out.
 
 ### Work not completed
-- Placeholder text (planned work we were not able to complete during this timeframe)
+- Yet to work on admin features.
 
 ### Current system state
-- Placeholder text (what our current system looks like, what features it has, etc.)
+- Most of entrant related features are implemented in the working build.
+- Most of organizer related features are implemented in the working build.
