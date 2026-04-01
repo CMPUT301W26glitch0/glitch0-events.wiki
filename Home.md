@@ -14,7 +14,7 @@ Welcome to the glitch0-events wiki!
 * Deliverables within all parts of the project can be found here:
   * [Product Backlog - List of all user stories](https://github.com/CMPUT301W26glitch0/glitch0-events/wiki/Part-2:-Product-Backlog)
   * [Storyboard - App Layout Diagram](https://github.com/CMPUT301W26glitch0/glitch0-events/wiki/Part-2:-Storyboard)
-  * [CRC Cards](https://github.com/CMPUT301W26glitch0/glitch0-events/wiki/Part-2:-CRC-Cards)
+  * [CRC Cards](https://github.com/CMPUT301W26glitch0/glitch0-events/wiki/Deliverable-%E2%80%90-CRC-Cards)
   * [UML Diagram](https://github.com/CMPUT301W26glitch0/glitch0-events/wiki/Deliverable-%E2%80%90-UML-Diagram)
 
 # Sprint Meetings
