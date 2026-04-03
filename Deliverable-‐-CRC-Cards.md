@@ -276,10 +276,22 @@ Updates/revisions have been made to the CRC Cards present in this page, in refer
 | Notify entrants about the result | notificationDB |
 
 ## AssignCoOrganizerActivity
+| Responsibilities | Collaborators |
+| :--- | :---: |
+| Organizers can view list of users and filter them | entrant |
+| Organizers can send invitation to users to be co-organizers | notification |
+| Notify database of the changes | eventDB |
 
 ## InviteEntrantToWaitingListActivity
+| Responsibilities | Collaborators |
+| :--- | :---: |
+| Organizers can search through users | entrant |
+| Organizers can send invitation to users  | notification |
+| In database, create WAITING_LIST_INVITATION to log the invitation | notificationDB |
 
 ## InviteUserAdapter
+| Responsibilities | Collaborators |
+| :--- | :---: |
 
 ## InvitedEntrantAdapter
 
