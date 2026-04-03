@@ -188,14 +188,36 @@ Updates/revisions have been made to the CRC Cards present in this page, in refer
 | Terminates activity if decline | |
 
 ## CommentAdapter
+| Responsibilities | Collaborators |
+| :--- | :---: |
+| Manage list of comments including adding, displaying and deleting | comment |
+| Update commentDB upon changes to comment | commmentDB |
+| Update UI of changes | EventDetailsActivity |
+
 
 ## FilterEventsActivity
+| Responsibilities | Collaborators |
+| :--- | :---: |
+| Filters events by Availibilty and Capacity | event |
+| Update UI to display filtered Activity | EventAdapter |
 
-## NotificationActivity
+## NotificationAdapter
+| Responsibilities | Collaborators |
+| :--- | :---: |
+| Manage list of notifications including adding, displaying and deleting | notification |
+| Update notificationDB upon changes to comment | notificationDB |
+| Update UI of changes | DashboardActivity |
 
 ## QRScanActivity
+| Responsibilities | Collaborators |
+| :--- | :---: |
+| Upon successful scan, redirect to EventsDetailActivity | EventsDetailActivity |
+| Currently superseded by ScanQRAcitivity | ScanQRAcitivity |
 
 ## ScanQRActivity
+| Responsibilities | Collaborators |
+| :--- | :---: |
+| Upon successful scan, redirect to EventsDetailActivity | EventsDetailActivity |
 
 # OrganizerUI
 ## OrganizerDashboardActivity
@@ -292,3 +314,32 @@ Updates/revisions have been made to the CRC Cards present in this page, in refer
 | :--- | :---: |
 | Display profiles on AdminDashboardActivity | AdminDashboardActivity |
 | Handles list of profiles displayed, including deletating | profileDB |
+
+## AdminCommentAdapter
+
+## AdminCommentEntry
+
+## AdminCommentsActivity
+
+## AdminEventBrowseAdapter
+
+## AdminEventsActivity
+
+## AdminImageAdapter
+
+## AdminImagePreviewActivity
+
+## AdminImagesActivity
+
+## AdminNotificationLogActivity
+
+## AdminNotificationLogAdapter
+
+## AdminProfileBrowseActivity
+
+## AdminProfileBrowseAdapter
+
+## AdminProfileDetailActivity
+
+## AdminProfilesActivity
+
