@@ -7,9 +7,9 @@ Updates/revisions have been made to the CRC Cards present in this page, in refer
 ## profile
 | Responsibilities | Collaborators |
 | :--- | :---: |
-| stores name, email, phone number, geolocation and can identify user by device | event |
-| can be edited| Organizer |
-| can be deleted| Entrant |
+| Stores name, email, phone number, geolocation and can identify user by device | event |
+| Organizer can be edit and delete their profile | Organizer |
+| Entrant can be edit and delete their profile| Entrant |
 | Admin can remove if it is inappropriate | admin |
 # Lottery
 ## lotteryPool
@@ -292,19 +292,51 @@ Updates/revisions have been made to the CRC Cards present in this page, in refer
 ## InviteUserAdapter
 | Responsibilities | Collaborators |
 | :--- | :---: |
+| Selects list of entrants that can be invited and their status | entrant |
+| Displays the list of users in UI | AssignCoOrganizerActivity |
+| User joins private event's waiting list upon accepting the invite | event |
 
 ## InvitedEntrantAdapter
+| Responsibilities | Collaborators |
+| :--- | :---: |
+| Returns list of entrants that are invited for an event and their status | entrant | 
+| Diaplays the list of entrants in UI | InviteEntrantToWaitingListActivity |
+| User joins private event's waiting list upon accepting the invite | event |
 
 ## NotifyCancelledEntrantsActivity
+| Responsibilities | Collaborators |
+| :--- | :---: |
+| Allows an organizer to compose and send a custom broadcast message | organizer |
+| The broadcast message is sent via notification | notification |
+| Notification is sent to all entrants in waiting list whose lottery outcome is DECLINED or CANCELLED unless they opted out | entrant |
 
 ## NotifySelectedEntrantsActivity
+| Responsibilities | Collaborators |
+| :--- | :---: |
+| Allows an organizer to compose and send a custom broadcast message | organizer |
+| The broadcast message is sent via notification | notification |
+| Notification is sent to all entrants in waiting list whose lottery outcome is SELECTED or ACCEPTED unless they opted out | entrant |
 
 ## NotifyWaitingListActivity
+| Responsibilities | Collaborators |
+| :--- | :---: |
+| Allows an organizer to compose and send a custom broadcast message  | organizer |
+| The broadcast message is sent via notification | notification |
+| Notification is sent to all entrants in waiting list unless they opted out | entrant |
+
 
 ## OrganizerCommentAdapter
+| Responsibilities | Collaborators |
+| :--- | :---: |
+| Selects list of comments to be displayed | comment |
+| Displays comments on UI | OrganizerEventDetailsActivity |
+| Organizers can delete comments | organizer |
 
 ## WaitingListMapAcitivty
-
+| Responsibilities | Collaborators |
+| :--- | :---: |
+| Displays map of user locations | entrant |
+| Retrieves user geolocation from entrantDB | entrantDB |
 
 
 # AdminUI
