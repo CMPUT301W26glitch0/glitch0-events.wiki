@@ -52,6 +52,12 @@ Updates/revisions have been made to the CRC Cards present in this page, in refer
 
 # Comment
 ## Comment 
+| Responsibilities | Collaborators |
+| :--- | :---: |
+| Users can write comments | user |
+| Comments are under specific event | event |
+| Organizers can view and delete comments | organizer |
+| Admins can view and delete comments | admin |
 
 # Entrant
 ## entrant
@@ -191,7 +197,7 @@ Updates/revisions have been made to the CRC Cards present in this page, in refer
 | Responsibilities | Collaborators |
 | :--- | :---: |
 | Manage list of comments including adding, displaying and deleting | comment |
-| Update commentDB upon changes to comment | commmentDB |
+| Update evetnDB upon changes to comment | eventDB |
 | Update UI of changes | EventDetailsActivity |
 
 
@@ -345,7 +351,8 @@ Updates/revisions have been made to the CRC Cards present in this page, in refer
 | :--- | :---: |
 | Main dashboard for admin, list all events and can delete the event | eventDB |
 | Sends notifications to entrants and attendees upon cancellation | notification |
-| Deletes poster from database | posterDB |
+| Deletes poster from database | poster |
+| Can delete event | event |
 
 ## AdminEventAdapter
 | Responsibilities | Collaborators |
@@ -357,33 +364,99 @@ Updates/revisions have been made to the CRC Cards present in this page, in refer
 | Responsibilities | Collaborators |
 | :--- | :---: |
 | Display profiles on AdminDashboardActivity | AdminDashboardActivity |
-| Handles list of profiles displayed, including deletating | profileDB |
+| Handles list of profiles displayed, including deleting | profile |
 
 ## AdminCommentAdapter
+| Responsibilities | Collaborators |
+| :--- | :---: |
+| Selects list of comments to be displayed | comment |
+| Displays comments on UI | AdminCommentsActivity |
+| Admins can delete comments | Admin |
 
 ## AdminCommentEntry
+| Responsibilities | Collaborators |
+| :--- | :---: |
+| Retrieves the comment info | comment |
+| Associate comment with related event | event |
 
 ## AdminCommentsActivity
+| Responsibilities | Collaborators |
+| :--- | :---: | 
+| Admin can browse and delete comments | comment |
+
 
 ## AdminEventBrowseAdapter
+| Responsibilities | Collaborators |
+| :--- | :---: |
+| Selects list of comments to be browsed | event |
+| Displays events on UI | AdminEventsActivity |
 
 ## AdminEventsActivity
+| Responsibilities | Collaborators |
+| :--- | :---: |
+| Displays all events with filters | event |
+| Navigate to EventDetailsActivity upon clicking on an event | EventDetailsActivity |
+
 
 ## AdminImageAdapter
+| Responsibilities | Collaborators |
+| :--- | :---: |
+| Selects list of images to be browsed | poster |
+| Displays posters on UI | AdminImagesActivity |
+| Admins can delete poster image | admin |
 
 ## AdminImagePreviewActivity
+| Responsibilities | Collaborators |
+| :--- | :---: |
+| Preview of the image | poster |
+| Provides remove button that admin can press to delete poster | admin |
+| Preserves the event, only poster is removed | event |
 
 ## AdminImagesActivity
+| Responsibilities | Collaborators |
+| :--- | :---: |
+| Displays grid of poster images | poster |
+| Displays event details for each poster | event |
+| Displays organizer name for each poster's event | organizer | 
+| Tapping an image redirects admin to AdminImagePreviewActivity | AdminImagePreviewActivity |
 
 ## AdminNotificationLogActivity
+| Responsibilities | Collaborators |
+| :--- | :---: |
+| Shows all notifications | notification |
+| Shows organizer who sent each notification | notification |
+| Shows who notification was sent to | entrant |
+| Shows event associated with the notification | event |
 
 ## AdminNotificationLogAdapter
+| Responsibilities | Collaborators |
+| :--- | :---: |
+| Selects list of notifications to be browsed | notification |
+| Displays notifications on UI | AdminNotificationLogActivity |
+
 
 ## AdminProfileBrowseActivity
+| Responsibilities | Collaborators |
+| :--- | :---: |
+| Admins can browse profiles | profile |
+| Redirect to AdminProfileDetailActivity when profile is clicked | AdminProfileDetailActivity |
+| The profiles can be filtered | |
 
 ## AdminProfileBrowseAdapter
+| Responsibilities | Collaborators |
+| :--- | :---: |
+| Selects list of profiles to be browsed | profile |
+| Displays profile on UI | AdminProfileBrowseActivity |
 
 ## AdminProfileDetailActivity
+| Responsibilities | Collaborators |
+| :--- | :---: |
+| Displays details of specific profile | profile |
+| Provides option to remove profile to admin | AdminProfileAdapter |
 
 ## AdminProfilesActivity
+| Responsibilities | Collaborators |
+| :--- | :---: |
+| Display admin's profile | profile |
+| Admin can alter their profile information | admin |
 
