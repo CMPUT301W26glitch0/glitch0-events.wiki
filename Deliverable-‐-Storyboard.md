@@ -1,4 +1,4 @@
-> **Note:** For readability purposes, please download images instead.
+> **Note:** For readability purposes, please download images instead. https://drive.google.com/drive/folders/13NX4gdS7XmNMs_ESFFPgonPwELXA4qyf?usp=sharing
 
 ## Story Board Screen Descriptions
 
