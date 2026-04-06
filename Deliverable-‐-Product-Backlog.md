@@ -43,7 +43,7 @@ This page outlines the product backlog for our group project, where each user st
 | US 02.02.02 | As an organizer I want to see on a map where entrants joined my event waiting list from. | High | 8 | ✅ Complete |
 | US 02.02.03 | As an organizer I want to enable or disable the geolocation requirement for my event. | Medium | 3 | ✅ Complete |
 | US 02.03.01 | As an organizer I want to OPTIONALLY limit the number of entrants who can join my waiting list. | Low | 3 | ✅ Complete |
-| US 02.04.01 | As an organizer I want to upload an event poster to the event details page to provide visual information to entrants. | Medium | 5 |
+| US 02.04.01 | As an organizer I want to upload an event poster to the event details page to provide visual information to entrants. | Medium | 5 | ✅ Complete |
 | US 02.04.02 | As an organizer I want to update an event poster to provide visual information to entrants. | Low | 2 | ✅ Complete |
 | US 02.05.01 | As an organizer I want to send a notification to chosen entrants to sign up for events. | Medium | 5 | ✅ Complete |
 | US 02.05.02 | As an organizer I want to set the system to sample a specified number of attendees to register for the event. | High | 8 | ✅ Complete |
