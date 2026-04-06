@@ -16,5 +16,5 @@ https://drive.google.com/drive/folders/13NX4gdS7XmNMs_ESFFPgonPwELXA4qyf?usp=sha
 <img width="700" height="403" alt="Organizer Enrolment" src="https://github.com/user-attachments/assets/2d2a0a98-9fab-4c70-89cc-c5cb675df583" />
 <img width="700" height="431" alt="Organizer Notification" src="https://github.com/user-attachments/assets/ce3e0673-e5de-4318-8a12-67c34b3852eb" />
 <img width="700" height="464" alt="Admin Use Case Flows" src="https://github.com/user-attachments/assets/768f80cd-1d95-4313-b530-0f1da1f5e359" />
-<img width="700" height="733" alt="Login Sequence" src="https://github.com/user-attachments/assets/e5c63262-71e0-450e-af6c-889dd48e8b1b" />
+<img width="700" height="733" alt="Login Sequence" src="https://github.com/user-attachments/assets/86469907-f0d7-40ce-9e3a-3290ddfef408" />
 
